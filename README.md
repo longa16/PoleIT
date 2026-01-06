@@ -21,7 +21,7 @@ We use docker-compose.yml to bundle the app with its dependencies (e.g., databas
     # Start all services
     docker-compose up -d
 
-## ⚙️ 2. CI/CD – GitHub Actions
+## 2. CI/CD – GitHub Actions
 GitHub Actions automates testing, linting, building, and deployment:
  CI Pipeline Overview
    -Lint code (PHPStan, ESLint, etc.)
