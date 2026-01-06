@@ -1,10 +1,10 @@
-# 🚀 Deployment Guide – PoleIT-VAL Website
+#  Deployment Guide – PoleIT-VAL Website
 
 This document details the **deployment process** of the **PoleIT-VAL** astronomy center website, using modern DevOps tools and best practices.
 
-## 📦 1. Dockerization
+##  1. Dockerization
 
-### 🐳 Dockerfile
+###  Dockerfile
 A `Dockerfile` is used to containerize the PHP-based web application (or Node.js if applicable).
 
     ```bash
@@ -14,7 +14,7 @@ A `Dockerfile` is used to containerize the PHP-based web application (or Node.js
     # Run the container locally
     docker run -p 3000:3000 poleit-val
 
-### 🧱 Docker Compose
+###  Docker Compose
 We use docker-compose.yml to bundle the app with its dependencies (e.g., database):
 
      ```bash
@@ -29,5 +29,5 @@ GitHub Actions automates testing, linting, building, and deployment:
    -Run tests on every PR
    -Build and publish Docker image
 
-## ☸️ 4. Deployment to K3s
+##  4. Deployment to K3s
 We use K3s to run our production cluster (lightweight Kubernetes).
